@@ -4,14 +4,9 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=riz-codes-867"><img src="https://www.gitskins.com/api/section/hero?username=riz-codes-867&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197420977%3Fu%3D70ff199e4f9976aa89d55a9edf4d98077e9af133%26v%3D4" alt="riz-codes-867 hero visual" /></a>
 </p>
 
-**Rizwan** · Frontend or full-stack engineer
+**Rizwan** · AI Engineer
 
-## Operating principles
-
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = remote
-PUBLIC_REPOS = 3
-COMMUNITY   = 0 followers</code></pre>
+## About me
 
 Building useful things and learning in public.
 
