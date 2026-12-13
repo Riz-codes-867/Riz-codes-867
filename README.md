@@ -8,7 +8,27 @@
 
 ## About me
 
-Building useful things and learning in public.
+🎓 Computer Science Student
+
+B.S. in Computer Science student at Cleveland State University (Fall 2026) with a 4.0 GPA, focusing on AI/ML engineering.
+
+
+💻 Building in AI & Software
+
+Building hands-on skills in Python, SQL, AI APIs, and prompt engineering. Earned the GitHub Foundations and DataCamp Python Developer Associate certifications, and currently working toward the DataCamp SQL Associate certification. Also working through Anthropic's certification courses to build skills in RAG, API development, tool use, and MCP.
+
+
+📊 Real-World Experience
+
+Completed an AI Prompt Engineering & Content Evaluation internship at GAO Tek, where I optimized 45+ prompts using context priming and prompt chaining. Previously worked as a Medical Data Analyst Intern at E&I Consulting Services. I also tutored SAT math on Schoolhouse for students in 8+ countries and helped teach at a weekend school, which strengthened my communication skills.
+
+
+🔎 What I'm Looking For
+
+I'm actively seeking AI/ML, software engineering, or data-focused internship opportunities where I can contribute to real-world projects, learn from experienced engineers, and keep growing as an AI/ML engineer.
+
+
+📩 Always open to connecting with students, recruiters, and professionals working in AI, ML, software engineering, and data.
 
 ## Infrastructure shipped
 
